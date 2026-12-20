@@ -1,0 +1,47 @@
+{
+  "name": "straddle-btc-0dte",
+  "version": "1.0.0",
+  "description": "CoinDCX BTC 0DTE ATM Straddle Automated Seller",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "start:1dte": "ts-node src/oneDte/index.ts",
+    "plan": "ts-node src/plan.ts",
+    "run-once": "RUN_ONCE=true ts-node src/index.ts",
+    "run-once:1dte": "RUN_ONCE=true ts-node src/oneDte/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --require ts-node/register --test src/oneDte/executor.test.ts",
+    "test:auth": "ts-node src/testAuth.ts",
+    "refresh-session": "node scripts/refresh-session.cjs",
+    "scan-secrets": "node scripts/pre-commit-secrets.cjs",
+    "verify:hooks": "node scripts/verify-hooks.cjs",
+    "report": "ts-node src/reportCli.ts",
+    "verify": "ts-node src/verifyCli.ts",
+    "doctor": "ts-node src/doctorCli.ts",
+    "acceptance": "node scripts/run-acceptance.cjs",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "keywords": [
+    "coindcx",
+    "bitcoin",
+    "straddle",
+    "0dte",
+    "options",
+    "crypto"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "imapflow": "^2.2.3",
+    "playwright": "^1.63.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,16 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+.env
+logs/
+state/
+*.log
+session.token
+session.token.*
+*.png
+__pycache__/
+*.pyc
+reports/*
+!reports/README.md
+records/*
+!records/README.md
